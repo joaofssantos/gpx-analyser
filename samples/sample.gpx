@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sample" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk><name>Example Ride</name><trkseg>
+    <trkpt lat="45.0000" lon="6.0000"><ele>900</ele></trkpt>
+    <trkpt lat="45.0005" lon="6.0005"><ele>905</ele></trkpt>
+    <trkpt lat="45.0010" lon="6.0010"><ele>920</ele></trkpt>
+    <trkpt lat="45.0015" lon="6.0015"><ele>940</ele></trkpt>
+    <trkpt lat="45.0020" lon="6.0020"><ele>960</ele></trkpt>
+    <trkpt lat="45.0025" lon="6.0025"><ele>965</ele></trkpt>
+    <trkpt lat="45.0030" lon="6.0030"><ele>980</ele></trkpt>
+    <trkpt lat="45.0035" lon="6.0035"><ele>995</ele></trkpt>
+    <trkpt lat="45.0040" lon="6.0040"><ele>1005</ele></trkpt>
+    <trkpt lat="45.0045" lon="6.0045"><ele>1010</ele></trkpt>
+    <trkpt lat="45.0050" lon="6.0050"><ele>1025</ele></trkpt>
+    <trkpt lat="45.0055" lon="6.0055"><ele>1030</ele></trkpt>
+    <trkpt lat="45.0060" lon="6.0060"><ele>1032</ele></trkpt>
+    <trkpt lat="45.0065" lon="6.0065"><ele>1035</ele></trkpt>
+  </trkseg></trk>
+</gpx>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>GPX Climb Analyzer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <h1>GPX Climb Analyzer</h1>
+  <div class="upload">
+    <input type="file" id="gpxFile" accept=".gpx" />
+    <button id="analyzeBtn">Analisar</button>
+  </div>
+  <div id="summary"></div>
+  <div class="legend" id="legend">
+    <div class="legend-item"><span class="swatch" style="background:#000"></span>HC &gt;15km &gt;8%</div>
+    <div class="legend-item"><span class="swatch" style="background:#7b3294"></span>Cat 1 8–15km 8–10%</div>
+    <div class="legend-item"><span class="swatch" style="background:#d73027"></span>Cat 2 5–8km 6–10%</div>
+    <div class="legend-item"><span class="swatch" style="background:#fc8d59"></span>Cat 3 2–4km 5–8%</div>
+    <div class="legend-item"><span class="swatch" style="background:#ffd92f"></span>Cat 4 1–2km 4–6%</div>
+    <div class="legend-item"><span class="swatch" style="background:#4fa3ff"></span>Geral - longa &gt;3km fora faixa</div>
+    <div class="legend-item"><span class="swatch" style="background:#b3e5fc"></span>Geral curta (&lt;=3km)</div>
+  </div>
+  <div class="layout">
+    <div id="map"></div>
+    <canvas id="altChart"></canvas>
+  </div>
+  <h2>Subidas Detectadas</h2>
+  <table id="climbsTable">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th class="sortable" data-sort="km_start">Km Início <span class="sort-icon"></span></th>
+        <th class="sortable" data-sort="km_end">Km Fim <span class="sort-icon"></span></th>
+        <th class="sortable" data-sort="distance">Distância (km) <span class="sort-icon"></span></th>
+        <th class="sortable" data-sort="gain">Ganho (m) <span class="sort-icon"></span></th>
+        <th class="sortable" data-sort="gradient">Grad% Média <span class="sort-icon"></span></th>
+        <th class="sortable" data-sort="category">Categoria <span class="sort-icon"></span></th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <script src="app.js"></script>
+</body>
+</html>
